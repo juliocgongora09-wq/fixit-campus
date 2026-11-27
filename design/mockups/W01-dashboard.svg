@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1024" viewBox="0 0 1440 1024" font-family="Inter, Arial, sans-serif"><title>W01-dashboard</title>
+<rect id="W01-dashboard" x="0" y="0" width="1440" height="1024" rx="0" fill="#F5F7FB"/>
+<rect x="0" y="0" width="240" height="1024" rx="0" fill="#102A5E"/>
+<text x="32" y="56" font-size="20" font-weight="700" fill="#fff" text-anchor="start">FixIt Campus</text>
+<rect x="16" y="100" width="208" height="40" rx="8" fill="#2457D6"/>
+<text x="36" y="126" font-size="14" font-weight="600" fill="#fff" text-anchor="start">Dashboard</text>
+<text x="36" y="174" font-size="14" font-weight="400" fill="#B8C4E0" text-anchor="start">Incidencias</text>
+<text x="36" y="222" font-size="14" font-weight="400" fill="#B8C4E0" text-anchor="start">Facturas</text>
+<text x="36" y="270" font-size="14" font-weight="400" fill="#B8C4E0" text-anchor="start">Analítica</text>
+<text x="36" y="318" font-size="14" font-weight="400" fill="#B8C4E0" text-anchor="start">Técnicos / Proveedores</text>
+<text x="36" y="984" font-size="14" font-weight="400" fill="#B8C4E0" text-anchor="start">Cerrar sesión</text>
+<text x="272" y="64" font-size="26" font-weight="700" fill="#1B2333" text-anchor="start">Dashboard de incidencias</text>
+<text x="1408" y="64" font-size="14" font-weight="500" fill="#6B7280" text-anchor="end">Admin · M. Ortega</text>
+<rect x="272" y="92" width="272" height="96" rx="14" fill="#fff" stroke="#D9DEE8" stroke-width="1"/>
+<rect x="272" y="92" width="6" height="96" rx="3" fill="#6D28D9"/>
+<text x="296" y="126" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">Abiertas</text>
+<text x="296" y="170" font-size="36" font-weight="700" fill="#6D28D9" text-anchor="start">24</text>
+<rect x="560" y="92" width="272" height="96" rx="14" fill="#fff" stroke="#D9DEE8" stroke-width="1"/>
+<rect x="560" y="92" width="6" height="96" rx="3" fill="#1D4ED8"/>
+<text x="584" y="126" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">En curso</text>
+<text x="584" y="170" font-size="36" font-weight="700" fill="#1D4ED8" text-anchor="start">11</text>
+<rect x="848" y="92" width="272" height="96" rx="14" fill="#fff" stroke="#D9DEE8" stroke-width="1"/>
+<rect x="848" y="92" width="6" height="96" rx="3" fill="#15803D"/>
+<text x="872" y="126" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">Resueltas</text>
+<text x="872" y="170" font-size="36" font-weight="700" fill="#15803D" text-anchor="start">86</text>
+<rect x="1136" y="92" width="272" height="96" rx="14" fill="#fff" stroke="#D9DEE8" stroke-width="1"/>
+<rect x="1136" y="92" width="6" height="96" rx="3" fill="#C62828"/>
+<text x="1160" y="126" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">Fuera de plazo</text>
+<text x="1160" y="170" font-size="36" font-weight="700" fill="#C62828" text-anchor="start">3</text>
+<rect x="272" y="208" width="1136" height="72" rx="14" fill="#fff" stroke="#D9DEE8" stroke-width="1"/>
+<rect x="292" y="224" width="190" height="40" rx="8" fill="#fff" stroke="#D9DEE8" stroke-width="1"/>
+<text x="304" y="249" font-size="13" font-weight="400" fill="#6B7280" text-anchor="start">Estado: Todos</text>
+<path d="M456 241 l6 6 l6 -6" fill="none" stroke="#6B7280" stroke-width="2"/>
+<rect x="497" y="224" width="190" height="40" rx="8" fill="#fff" stroke="#D9DEE8" stroke-width="1"/>
+<text x="509" y="249" font-size="13" font-weight="400" fill="#6B7280" text-anchor="start">Prioridad: Todas</text>
+<path d="M661 241 l6 6 l6 -6" fill="none" stroke="#6B7280" stroke-width="2"/>
+<rect x="702" y="224" width="190" height="40" rx="8" fill="#fff" stroke="#D9DEE8" stroke-width="1"/>
+<text x="714" y="249" font-size="13" font-weight="400" fill="#6B7280" text-anchor="start">Espacio: Todos</text>
+<path d="M866 241 l6 6 l6 -6" fill="none" stroke="#6B7280" stroke-width="2"/>
+<rect x="907" y="224" width="190" height="40" rx="8" fill="#fff" stroke="#D9DEE8" stroke-width="1"/>
+<text x="919" y="249" font-size="13" font-weight="400" fill="#6B7280" text-anchor="start">Categoría: Todas</text>
+<path d="M1071 241 l6 6 l6 -6" fill="none" stroke="#6B7280" stroke-width="2"/>
+<rect x="1120" y="224" width="120" height="40" rx="10" fill="#fff" stroke="#2457D6" stroke-width="1.5"/>
+<text x="1180.0" y="249.0" font-size="14" font-weight="600" fill="#2457D6" text-anchor="middle">Limpiar</text>
+<rect x="1256" y="224" width="132" height="40" rx="10" fill="#2457D6"/>
+<text x="1322.0" y="249.0" font-size="14" font-weight="600" fill="#fff" text-anchor="middle">Aplicar</text>
+<rect x="272" y="300" width="1136" height="560" rx="14" fill="#fff" stroke="#D9DEE8" stroke-width="1"/>
+<rect x="273" y="301" width="1134" height="44" rx="13" fill="#EEF2FA"/>
+<text x="296" y="328" font-size="13" font-weight="700" fill="#6B7280" text-anchor="start">ID</text>
+<text x="360" y="328" font-size="13" font-weight="700" fill="#6B7280" text-anchor="start">Título</text>
+<text x="620" y="328" font-size="13" font-weight="700" fill="#6B7280" text-anchor="start">Espacio</text>
+<text x="760" y="328" font-size="13" font-weight="700" fill="#6B7280" text-anchor="start">Categoría</text>
+<text x="890" y="328" font-size="13" font-weight="700" fill="#6B7280" text-anchor="start">Prioridad</text>
+<text x="1005" y="328" font-size="13" font-weight="700" fill="#6B7280" text-anchor="start">Estado</text>
+<text x="1120" y="328" font-size="13" font-weight="700" fill="#6B7280" text-anchor="start">Asignado a</text>
+<text x="1250" y="328" font-size="13" font-weight="700" fill="#6B7280" text-anchor="start">Fecha</text>
+<text x="1350" y="328" font-size="13" font-weight="700" fill="#6B7280" text-anchor="start">Acción</text>
+<line x1="273" y1="345" x2="1407" y2="345" stroke="#D9DEE8" stroke-width="1"/>
+<text x="296" y="379" font-size="13" font-weight="600" fill="#1B2333" text-anchor="start">#1042</text>
+<text x="360" y="379" font-size="13" font-weight="400" fill="#1B2333" text-anchor="start">Proyector no enciende</text>
+<text x="620" y="379" font-size="13" font-weight="400" fill="#1B2333" text-anchor="start">Aula 2.04</text>
+<text x="760" y="379" font-size="13" font-weight="400" fill="#1B2333" text-anchor="start">Informática</text>
+<rect x="890" y="361" width="48" height="24" rx="12" fill="#FFEDD5"/>
+<text x="914.0" y="377" font-size="12" font-weight="600" fill="#C2410C" text-anchor="middle">Alta</text>
+<rect x="1005" y="361" width="70" height="24" rx="12" fill="#EDE9FE"/>
+<text x="1040.0" y="377" font-size="12" font-weight="600" fill="#6D28D9" text-anchor="middle">Abierta</text>
+<text x="1120" y="379" font-size="13" font-weight="400" fill="#6B7280" text-anchor="start">Sin asignar</text>
+<text x="1250" y="379" font-size="13" font-weight="400" fill="#1B2333" text-anchor="start">26/11/2026</text>
+<text x="1350" y="379" font-size="13" font-weight="600" fill="#2457D6" text-anchor="start">Ver</text>
+<line x1="273" y1="401" x2="1407" y2="401" stroke="#D9DEE8" stroke-width="1"/>
+<text x="296" y="435" font-size="13" font-weight="600" fill="#1B2333" text-anchor="start">#1041</text>
+<text x="360" y="435" font-size="13" font-weight="400" fill="#1B2333" text-anchor="start">Fuga de agua en aseo</text>
+<text x="620" y="435" font-size="13" font-weight="400" fill="#1B2333" text-anchor="start">Planta 1</text>
+<text x="760" y="435" font-size="13" font-weight="400" fill="#1B2333" text-anchor="start">Fontanería</text>
+<rect x="890" y="417" width="70" height="24" rx="12" fill="#991B1B"/>
+<text x="925.0" y="433" font-size="12" font-weight="600" fill="#FFFFFF" text-anchor="middle">Urgente</text>
+<rect x="1005" y="417" width="77" height="24" rx="12" fill="#DBEAFE"/>
+<text x="1043.5" y="433" font-size="12" font-weight="600" fill="#1D4ED8" text-anchor="middle">En curso</text>
+<text x="1120" y="435" font-size="13" font-weight="400" fill="#1B2333" text-anchor="start">J. Ruiz</text>
+<text x="1250" y="435" font-size="13" font-weight="400" fill="#1B2333" text-anchor="start">06/11/2026</text>
+<text x="1350" y="435" font-size="13" font-weight="600" fill="#2457D6" text-anchor="start">Ver</text>
+<line x1="273" y1="457" x2="1407" y2="457" stroke="#D9DEE8" stroke-width="1"/>
+<text x="296" y="491" font-size="13" font-weight="600" fill="#1B2333" text-anchor="start">#1039</text>
+<text x="360" y="491" font-size="13" font-weight="400" fill="#1B2333" text-anchor="start">Enchufe suelto</text>
+<text x="620" y="491" font-size="13" font-weight="400" fill="#1B2333" text-anchor="start">Lab. Redes</text>
+<text x="760" y="491" font-size="13" font-weight="400" fill="#1B2333" text-anchor="start">Electricidad</text>
+<rect x="890" y="473" width="56" height="24" rx="12" fill="#FEF3C7"/>
+<text x="918.0" y="489" font-size="12" font-weight="600" fill="#B45309" text-anchor="middle">Media</text>
+<rect x="1005" y="473" width="77" height="24" rx="12" fill="#DBEAFE"/>
+<text x="1043.5" y="489" font-size="12" font-weight="600" fill="#1D4ED8" text-anchor="middle">En curso</text>
+<text x="1120" y="491" font-size="13" font-weight="400" fill="#1B2333" text-anchor="start">Electro S.L.</text>
+<text x="1250" y="491" font-size="13" font-weight="400" fill="#1B2333" text-anchor="start">03/11/2026</text>
+<text x="1350" y="491" font-size="13" font-weight="600" fill="#2457D6" text-anchor="start">Ver</text>
+<line x1="273" y1="513" x2="1407" y2="513" stroke="#D9DEE8" stroke-width="1"/>
+<text x="296" y="547" font-size="13" font-weight="600" fill="#1B2333" text-anchor="start">#1037</text>
+<text x="360" y="547" font-size="13" font-weight="400" fill="#1B2333" text-anchor="start">Aire acondicionado</text>
+<text x="620" y="547" font-size="13" font-weight="400" fill="#1B2333" text-anchor="start">Aula 3.01</text>
+<text x="760" y="547" font-size="13" font-weight="400" fill="#1B2333" text-anchor="start">Climatización</text>
+<rect x="890" y="529" width="56" height="24" rx="12" fill="#FEF3C7"/>
+<text x="918.0" y="545" font-size="12" font-weight="600" fill="#B45309" text-anchor="middle">Media</text>
+<rect x="1005" y="529" width="70" height="24" rx="12" fill="#EDE9FE"/>
+<text x="1040.0" y="545" font-size="12" font-weight="600" fill="#6D28D9" text-anchor="middle">Abierta</text>
+<text x="1120" y="547" font-size="13" font-weight="400" fill="#6B7280" text-anchor="start">Sin asignar</text>
+<text x="1250" y="547" font-size="13" font-weight="400" fill="#1B2333" text-anchor="start">02/11/2026</text>
+<text x="1350" y="547" font-size="13" font-weight="600" fill="#2457D6" text-anchor="start">Ver</text>
+<line x1="273" y1="569" x2="1407" y2="569" stroke="#D9DEE8" stroke-width="1"/>
+<text x="296" y="603" font-size="13" font-weight="600" fill="#1B2333" text-anchor="start">#1033</text>
+<text x="360" y="603" font-size="13" font-weight="400" fill="#1B2333" text-anchor="start">Silla rota</text>
+<text x="620" y="603" font-size="13" font-weight="400" fill="#1B2333" text-anchor="start">Aula 1.12</text>
+<text x="760" y="603" font-size="13" font-weight="400" fill="#1B2333" text-anchor="start">Mobiliario</text>
+<rect x="890" y="585" width="48" height="24" rx="12" fill="#CCFBF1"/>
+<text x="914.0" y="601" font-size="12" font-weight="600" fill="#0F766E" text-anchor="middle">Baja</text>
+<rect x="1005" y="585" width="77" height="24" rx="12" fill="#DCFCE7"/>
+<text x="1043.5" y="601" font-size="12" font-weight="600" fill="#15803D" text-anchor="middle">Resuelta</text>
+<text x="1120" y="603" font-size="13" font-weight="400" fill="#1B2333" text-anchor="start">A. Gil</text>
+<text x="1250" y="603" font-size="13" font-weight="400" fill="#1B2333" text-anchor="start">28/10/2026</text>
+<text x="1350" y="603" font-size="13" font-weight="600" fill="#2457D6" text-anchor="start">Ver</text>
+<line x1="273" y1="625" x2="1407" y2="625" stroke="#D9DEE8" stroke-width="1"/>
+<text x="296" y="659" font-size="13" font-weight="600" fill="#1B2333" text-anchor="start">#1030</text>
+<text x="360" y="659" font-size="13" font-weight="400" fill="#1B2333" text-anchor="start">Cable HDMI dañado</text>
+<text x="620" y="659" font-size="13" font-weight="400" fill="#1B2333" text-anchor="start">Sala juntas</text>
+<text x="760" y="659" font-size="13" font-weight="400" fill="#1B2333" text-anchor="start">Informática</text>
+<rect x="890" y="641" width="48" height="24" rx="12" fill="#CCFBF1"/>
+<text x="914.0" y="657" font-size="12" font-weight="600" fill="#0F766E" text-anchor="middle">Baja</text>
+<rect x="1005" y="641" width="70" height="24" rx="12" fill="#E5E7EB"/>
+<text x="1040.0" y="657" font-size="12" font-weight="600" fill="#374151" text-anchor="middle">Cerrada</text>
+<text x="1120" y="659" font-size="13" font-weight="400" fill="#1B2333" text-anchor="start">J. Ruiz</text>
+<text x="1250" y="659" font-size="13" font-weight="400" fill="#1B2333" text-anchor="start">25/10/2026</text>
+<text x="1350" y="659" font-size="13" font-weight="600" fill="#2457D6" text-anchor="start">Ver</text>
+<line x1="273" y1="681" x2="1407" y2="681" stroke="#D9DEE8" stroke-width="1"/>
+<text x="296" y="715" font-size="13" font-weight="600" fill="#1B2333" text-anchor="start">#1028</text>
+<text x="360" y="715" font-size="13" font-weight="400" fill="#1B2333" text-anchor="start">Luz parpadeante</text>
+<text x="620" y="715" font-size="13" font-weight="400" fill="#1B2333" text-anchor="start">Pasillo B</text>
+<text x="760" y="715" font-size="13" font-weight="400" fill="#1B2333" text-anchor="start">Electricidad</text>
+<rect x="890" y="697" width="56" height="24" rx="12" fill="#FEF3C7"/>
+<text x="918.0" y="713" font-size="12" font-weight="600" fill="#B45309" text-anchor="middle">Media</text>
+<rect x="1005" y="697" width="70" height="24" rx="12" fill="#EDE9FE"/>
+<text x="1040.0" y="713" font-size="12" font-weight="600" fill="#6D28D9" text-anchor="middle">Abierta</text>
+<text x="1120" y="715" font-size="13" font-weight="400" fill="#6B7280" text-anchor="start">Sin asignar</text>
+<text x="1250" y="715" font-size="13" font-weight="400" fill="#1B2333" text-anchor="start">24/10/2026</text>
+<text x="1350" y="715" font-size="13" font-weight="600" fill="#2457D6" text-anchor="start">Ver</text>
+<line x1="273" y1="737" x2="1407" y2="737" stroke="#D9DEE8" stroke-width="1"/>
+<text x="296" y="771" font-size="13" font-weight="600" fill="#1B2333" text-anchor="start">#1025</text>
+<text x="360" y="771" font-size="13" font-weight="400" fill="#1B2333" text-anchor="start">Puerta no cierra</text>
+<text x="620" y="771" font-size="13" font-weight="400" fill="#1B2333" text-anchor="start">Aula 0.03</text>
+<text x="760" y="771" font-size="13" font-weight="400" fill="#1B2333" text-anchor="start">Carpintería</text>
+<rect x="890" y="753" width="48" height="24" rx="12" fill="#FFEDD5"/>
+<text x="914.0" y="769" font-size="12" font-weight="600" fill="#C2410C" text-anchor="middle">Alta</text>
+<rect x="1005" y="753" width="77" height="24" rx="12" fill="#DCFCE7"/>
+<text x="1043.5" y="769" font-size="12" font-weight="600" fill="#15803D" text-anchor="middle">Resuelta</text>
+<text x="1120" y="771" font-size="13" font-weight="400" fill="#1B2333" text-anchor="start">A. Gil</text>
+<text x="1250" y="771" font-size="13" font-weight="400" fill="#1B2333" text-anchor="start">22/10/2026</text>
+<text x="1350" y="771" font-size="13" font-weight="600" fill="#2457D6" text-anchor="start">Ver</text>
+<line x1="273" y1="805" x2="1407" y2="805" stroke="#D9DEE8" stroke-width="1"/>
+<text x="296" y="838" font-size="13" font-weight="400" fill="#6B7280" text-anchor="start">Mostrando 1–8 de 121</text>
+<rect x="1250" y="822" width="24" height="24" rx="6" fill="#fff" stroke="#D9DEE8" stroke-width="1"/>
+<text x="1262" y="839" font-size="12" font-weight="600" fill="#1B2333" text-anchor="middle">‹</text>
+<rect x="1280" y="822" width="24" height="24" rx="6" fill="#2457D6"/>
+<text x="1292" y="839" font-size="12" font-weight="600" fill="#fff" text-anchor="middle">1</text>
+<rect x="1310" y="822" width="24" height="24" rx="6" fill="#fff" stroke="#D9DEE8" stroke-width="1"/>
+<text x="1322" y="839" font-size="12" font-weight="600" fill="#1B2333" text-anchor="middle">2</text>
+<rect x="1340" y="822" width="24" height="24" rx="6" fill="#fff" stroke="#D9DEE8" stroke-width="1"/>
+<text x="1352" y="839" font-size="12" font-weight="600" fill="#1B2333" text-anchor="middle">3</text>
+<rect x="1370" y="822" width="24" height="24" rx="6" fill="#fff" stroke="#D9DEE8" stroke-width="1"/>
+<text x="1382" y="839" font-size="12" font-weight="600" fill="#1B2333" text-anchor="middle">›</text>
+<rect x="272" y="880" width="1136" height="64" rx="14" fill="#fff" stroke="#D9DEE8" stroke-width="1"/>
+<text x="296" y="918" font-size="14" font-weight="600" fill="#1B2333" text-anchor="start">Informe de incidencias abiertas y fuera de plazo</text>
+<rect x="1188" y="892" width="200" height="40" rx="10" fill="#fff" stroke="#2457D6" stroke-width="1.5"/>
+<text x="1288.0" y="917.0" font-size="14" font-weight="600" fill="#2457D6" text-anchor="middle">Generar informe Word</text>
+</svg>

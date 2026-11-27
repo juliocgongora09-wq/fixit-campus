@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844" font-family="Inter, Arial, sans-serif"><title>M01b-login-error</title>
+<rect id="M01b-login-error" x="0" y="0" width="390" height="844" rx="0" fill="#F5F7FB"/>
+<rect x="145" y="110" width="100" height="100" rx="26" fill="#2457D6"/>
+<text x="195" y="175" font-size="40" font-weight="700" fill="#fff" text-anchor="middle">FC</text>
+<text x="195" y="250" font-size="26" font-weight="700" fill="#1B2333" text-anchor="middle">FixIt Campus</text>
+<text x="195" y="276" font-size="14" font-weight="400" fill="#6B7280" text-anchor="middle">Comunica averías de tu campus</text>
+<text x="24" y="330" font-size="13" font-weight="600" fill="#1B2333" text-anchor="start">Correo institucional</text>
+<rect x="24" y="338" width="342" height="48" rx="10" fill="#fff" stroke="#C62828" stroke-width="1.5"/>
+<text x="38" y="367.0" font-size="15" font-weight="400" fill="#1B2333" text-anchor="start">nombre@campus</text>
+<text x="24" y="404" font-size="12" font-weight="500" fill="#C62828" text-anchor="start">Introduce un correo institucional válido</text>
+<text x="24" y="432" font-size="13" font-weight="600" fill="#1B2333" text-anchor="start">Contraseña</text>
+<rect x="24" y="440" width="342" height="48" rx="10" fill="#fff" stroke="#D9DEE8" stroke-width="1"/>
+<text x="38" y="469.0" font-size="15" font-weight="400" fill="#1B2333" text-anchor="start">••••••••</text>
+<rect x="24" y="526" width="342" height="52" rx="10" fill="#2457D6"/>
+<text x="195.0" y="557.0" font-size="16" font-weight="600" fill="#fff" text-anchor="middle">Entrar</text>
+<text x="195" y="614" font-size="14" font-weight="500" fill="#2457D6" text-anchor="middle">¿Has olvidado tu contraseña?</text>
+</svg>

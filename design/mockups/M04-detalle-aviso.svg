@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844" font-family="Inter, Arial, sans-serif"><title>M04-detalle-aviso</title>
+<rect id="M04-detalle-aviso" x="0" y="0" width="390" height="844" rx="0" fill="#F5F7FB"/>
+<rect x="0" y="0" width="390" height="96" rx="0" fill="#2457D6"/>
+<path d="M30 52 l-8 8 l8 8" fill="none" stroke="#fff" stroke-width="2.5"/>
+<text x="48" y="66" font-size="22" font-weight="700" fill="#fff" text-anchor="start">Detalle del aviso</text>
+<rect x="0" y="96" width="390" height="36" rx="0" fill="#FEF3C7"/>
+<text x="24" y="119" font-size="13" font-weight="600" fill="#B45309" text-anchor="start">Sin conexión · último listado de hoy, 9:30</text>
+<rect x="24" y="148" width="342" height="130" rx="14" fill="#CBD5E1"/>
+<text x="195" y="218" font-size="13" font-weight="600" fill="#475569" text-anchor="middle">Foto de la avería</text>
+<text x="24" y="310" font-size="20" font-weight="700" fill="#1B2333" text-anchor="start">Fuga de agua en aseo</text>
+<rect x="24" y="322" width="77" height="24" rx="12" fill="#DBEAFE"/>
+<text x="62.5" y="338" font-size="12" font-weight="600" fill="#1D4ED8" text-anchor="middle">En curso</text>
+<rect x="112" y="322" width="70" height="24" rx="12" fill="#991B1B"/>
+<text x="147.0" y="338" font-size="12" font-weight="600" fill="#FFFFFF" text-anchor="middle">Urgente</text>
+<text x="24" y="370" font-size="13" font-weight="400" fill="#6B7280" text-anchor="start">Planta 1 · Fontanería · Objetivo: hoy</text>
+<rect x="24" y="388" width="342" height="74" rx="14" fill="#fff" stroke="#D9DEE8" stroke-width="1"/>
+<line x1="56" y1="412" x2="148" y2="412" stroke="#2457D6" stroke-width="2"/>
+<circle cx="56" cy="412" r="8" fill="#2457D6" stroke="#2457D6" stroke-width="2"/>
+<text x="56" y="444" font-size="12" font-weight="600" fill="#1B2333" text-anchor="middle">Abierta</text>
+<line x1="148" y1="412" x2="240" y2="412" stroke="#D9DEE8" stroke-width="2"/>
+<circle cx="148" cy="412" r="8" fill="#2457D6" stroke="#2457D6" stroke-width="2"/>
+<text x="148" y="444" font-size="12" font-weight="600" fill="#1B2333" text-anchor="middle">En curso</text>
+<line x1="240" y1="412" x2="332" y2="412" stroke="#D9DEE8" stroke-width="2"/>
+<circle cx="240" cy="412" r="8" fill="#fff" stroke="#D9DEE8" stroke-width="2"/>
+<text x="240" y="444" font-size="12" font-weight="400" fill="#6B7280" text-anchor="middle">Resuelta</text>
+<circle cx="332" cy="412" r="8" fill="#fff" stroke="#D9DEE8" stroke-width="2"/>
+<text x="332" y="444" font-size="12" font-weight="400" fill="#6B7280" text-anchor="middle">Cerrada</text>
+<text x="24" y="494" font-size="15" font-weight="700" fill="#1B2333" text-anchor="start">Comentarios del técnico</text>
+<rect x="24" y="506" width="342" height="92" rx="14" fill="#fff" stroke="#D9DEE8" stroke-width="1"/>
+<text x="40" y="530" font-size="12" font-weight="600" fill="#6B7280" text-anchor="start">J. Ruiz · Técnico · 06/11 10:05</text>
+<text x="40" y="554" font-size="14" font-weight="400" fill="#1B2333" text-anchor="start">Hemos cerrado la llave de paso.</text>
+<text x="40" y="576" font-size="14" font-weight="400" fill="#1B2333" text-anchor="start">Hoy cambiamos la tubería.</text>
+<text x="24" y="628" font-size="15" font-weight="700" fill="#1B2333" text-anchor="start">Historial</text>
+<circle cx="32" cy="651" r="5" fill="#2457D6"/>
+<text x="46" y="656" font-size="13" font-weight="500" fill="#1B2333" text-anchor="start">Aviso creado · Abierta</text>
+<text x="366" y="656" font-size="12" font-weight="400" fill="#6B7280" text-anchor="end">06/11 09:14</text>
+<circle cx="32" cy="683" r="5" fill="#2457D6"/>
+<text x="46" y="688" font-size="13" font-weight="500" fill="#1B2333" text-anchor="start">Asignado a J. Ruiz · En curso</text>
+<text x="366" y="688" font-size="12" font-weight="400" fill="#6B7280" text-anchor="end">06/11 10:02</text>
+<rect x="0" y="764" width="390" height="80" rx="0" fill="#fff" stroke="#D9DEE8" stroke-width="1"/>
+<circle cx="65" cy="794" r="11" fill="#fff" stroke="#6B7280" stroke-width="2"/>
+<text x="65" y="826" font-size="12" font-weight="400" fill="#6B7280" text-anchor="middle">Comunicar</text>
+<circle cx="195" cy="794" r="11" fill="#2457D6" stroke="#2457D6" stroke-width="2"/>
+<text x="195" y="826" font-size="12" font-weight="600" fill="#2457D6" text-anchor="middle">Mis avisos</text>
+<circle cx="325" cy="794" r="11" fill="#fff" stroke="#6B7280" stroke-width="2"/>
+<text x="325" y="826" font-size="12" font-weight="400" fill="#6B7280" text-anchor="middle">Perfil</text>
+</svg>

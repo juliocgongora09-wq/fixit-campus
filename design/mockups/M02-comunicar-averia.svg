@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844" font-family="Inter, Arial, sans-serif"><title>M02-comunicar-averia</title>
+<rect id="M02-comunicar-averia" x="0" y="0" width="390" height="844" rx="0" fill="#F5F7FB"/>
+<rect x="0" y="0" width="390" height="96" rx="0" fill="#2457D6"/>
+<text x="24" y="66" font-size="22" font-weight="700" fill="#fff" text-anchor="start">Comunicar avería</text>
+<text x="24" y="126" font-size="13" font-weight="600" fill="#1B2333" text-anchor="start">Espacio *</text>
+<rect x="24" y="134" width="342" height="48" rx="10" fill="#fff" stroke="#D9DEE8" stroke-width="1"/>
+<text x="38" y="163.0" font-size="15" font-weight="400" fill="#1B2333" text-anchor="start">Aula 2.04</text>
+<path d="M336 155.0 l7 7 l7 -7" fill="none" stroke="#6B7280" stroke-width="2"/>
+<text x="24" y="202" font-size="13" font-weight="600" fill="#1B2333" text-anchor="start">Categoría *</text>
+<rect x="24" y="210" width="342" height="48" rx="10" fill="#fff" stroke="#D9DEE8" stroke-width="1"/>
+<text x="38" y="239.0" font-size="15" font-weight="400" fill="#1B2333" text-anchor="start">Informática</text>
+<path d="M336 231.0 l7 7 l7 -7" fill="none" stroke="#6B7280" stroke-width="2"/>
+<text x="24" y="278" font-size="13" font-weight="600" fill="#1B2333" text-anchor="start">Descripción *</text>
+<rect x="24" y="286" width="342" height="84" rx="10" fill="#fff" stroke="#D9DEE8" stroke-width="1"/>
+<text x="38" y="312" font-size="15" font-weight="400" fill="#1B2333" text-anchor="start">El proyector no enciende.</text>
+<rect x="24" y="386" width="200" height="44" rx="10" fill="#fff" stroke="#2457D6" stroke-width="1.5"/>
+<text x="124" y="413" font-size="16" font-weight="600" fill="#2457D6" text-anchor="middle">Añadir foto</text>
+<rect x="240" y="386" width="44" height="44" rx="8" fill="#CBD5E1"/>
+<text x="262" y="413" font-size="11" font-weight="600" fill="#475569" text-anchor="middle">Foto</text>
+<text x="24" y="462" font-size="14" font-weight="700" fill="#1B2333" text-anchor="start">Preguntas de prioridad (obligatorias)</text>
+<rect x="24" y="488" width="342" height="64" rx="10" fill="#fff" stroke="#D9DEE8" stroke-width="1"/>
+<text x="38" y="512" font-size="14" font-weight="500" fill="#1B2333" text-anchor="start">¿Hay riesgo para las personas?</text>
+<circle cx="46" cy="534" r="7" fill="#fff" stroke="#2457D6" stroke-width="2"/>
+<text x="60" y="539" font-size="14" font-weight="400" fill="#1B2333" text-anchor="start">Sí</text>
+<circle cx="120" cy="534" r="7" fill="#fff" stroke="#2457D6" stroke-width="2"/>
+<text x="134" y="539" font-size="14" font-weight="400" fill="#1B2333" text-anchor="start">No</text>
+<circle cx="120" cy="534" r="3.5" fill="#2457D6"/>
+<rect x="24" y="560" width="342" height="64" rx="10" fill="#fff" stroke="#D9DEE8" stroke-width="1"/>
+<text x="38" y="584" font-size="14" font-weight="500" fill="#1B2333" text-anchor="start">¿Impide usar el espacio o dar clase?</text>
+<circle cx="46" cy="606" r="7" fill="#fff" stroke="#2457D6" stroke-width="2"/>
+<text x="60" y="611" font-size="14" font-weight="400" fill="#1B2333" text-anchor="start">Sí</text>
+<circle cx="46" cy="606" r="3.5" fill="#2457D6"/>
+<circle cx="120" cy="606" r="7" fill="#fff" stroke="#2457D6" stroke-width="2"/>
+<text x="134" y="611" font-size="14" font-weight="400" fill="#1B2333" text-anchor="start">No</text>
+<rect x="24" y="636" width="342" height="52" rx="10" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1"/>
+<text x="38" y="658" font-size="13" font-weight="600" fill="#6B7280" text-anchor="start">Prioridad propuesta:</text>
+<rect x="176" y="643" width="48" height="24" rx="12" fill="#FFEDD5"/>
+<text x="200.0" y="659" font-size="12" font-weight="600" fill="#C2410C" text-anchor="middle">Alta</text>
+<text x="38" y="680" font-size="13" font-weight="600" fill="#1B2333" text-anchor="start">Fecha objetivo: 27/11/2026</text>
+<rect x="24" y="704" width="342" height="48" rx="10" fill="#2457D6"/>
+<text x="195.0" y="733.0" font-size="16" font-weight="600" fill="#fff" text-anchor="middle">Enviar aviso</text>
+<rect x="0" y="764" width="390" height="80" rx="0" fill="#fff" stroke="#D9DEE8" stroke-width="1"/>
+<circle cx="65" cy="794" r="11" fill="#2457D6" stroke="#2457D6" stroke-width="2"/>
+<text x="65" y="826" font-size="12" font-weight="600" fill="#2457D6" text-anchor="middle">Comunicar</text>
+<circle cx="195" cy="794" r="11" fill="#fff" stroke="#6B7280" stroke-width="2"/>
+<text x="195" y="826" font-size="12" font-weight="400" fill="#6B7280" text-anchor="middle">Mis avisos</text>
+<circle cx="325" cy="794" r="11" fill="#fff" stroke="#6B7280" stroke-width="2"/>
+<text x="325" y="826" font-size="12" font-weight="400" fill="#6B7280" text-anchor="middle">Perfil</text>
+</svg>

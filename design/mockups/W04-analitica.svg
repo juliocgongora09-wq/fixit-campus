@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1024" viewBox="0 0 1440 1024" font-family="Inter, Arial, sans-serif"><title>W04-analitica</title>
+<rect id="W04-analitica" x="0" y="0" width="1440" height="1024" rx="0" fill="#F5F7FB"/>
+<rect x="0" y="0" width="240" height="1024" rx="0" fill="#102A5E"/>
+<text x="32" y="56" font-size="20" font-weight="700" fill="#fff" text-anchor="start">FixIt Campus</text>
+<text x="36" y="126" font-size="14" font-weight="400" fill="#B8C4E0" text-anchor="start">Dashboard</text>
+<text x="36" y="174" font-size="14" font-weight="400" fill="#B8C4E0" text-anchor="start">Incidencias</text>
+<text x="36" y="222" font-size="14" font-weight="400" fill="#B8C4E0" text-anchor="start">Facturas</text>
+<rect x="16" y="244" width="208" height="40" rx="8" fill="#2457D6"/>
+<text x="36" y="270" font-size="14" font-weight="600" fill="#fff" text-anchor="start">Analítica</text>
+<text x="36" y="318" font-size="14" font-weight="400" fill="#B8C4E0" text-anchor="start">Técnicos / Proveedores</text>
+<text x="36" y="984" font-size="14" font-weight="400" fill="#B8C4E0" text-anchor="start">Cerrar sesión</text>
+<text x="272" y="64" font-size="26" font-weight="700" fill="#1B2333" text-anchor="start">Analítica</text>
+<text x="1408" y="64" font-size="14" font-weight="500" fill="#6B7280" text-anchor="end">Técnico · J. Ruiz</text>
+<text x="272" y="96" font-size="14" font-weight="400" fill="#6B7280" text-anchor="start">El backend envía las incidencias al servicio Python, que devuelve el gráfico en PNG.</text>
+<rect x="272" y="116" width="1136" height="72" rx="14" fill="#fff" stroke="#D9DEE8" stroke-width="1"/>
+<rect x="292" y="132" width="260" height="40" rx="8" fill="#fff" stroke="#D9DEE8" stroke-width="1"/>
+<text x="304" y="157" font-size="13" font-weight="400" fill="#6B7280" text-anchor="start">Gráfico: Incidencias por categoría</text>
+<path d="M526 149 l6 6 l6 -6" fill="none" stroke="#6B7280" stroke-width="2"/>
+<rect x="568" y="132" width="200" height="40" rx="8" fill="#fff" stroke="#D9DEE8" stroke-width="1"/>
+<text x="580" y="157" font-size="13" font-weight="400" fill="#6B7280" text-anchor="start">Periodo: Noviembre 2026</text>
+<path d="M742 149 l6 6 l6 -6" fill="none" stroke="#6B7280" stroke-width="2"/>
+<rect x="1236" y="132" width="152" height="40" rx="10" fill="#2457D6"/>
+<text x="1312.0" y="157.0" font-size="14" font-weight="600" fill="#fff" text-anchor="middle">Ver analítica</text>
+<rect x="272" y="208" width="1136" height="600" rx="14" fill="#fff" stroke="#D9DEE8" stroke-width="1"/>
+<text x="296" y="244" font-size="15" font-weight="700" fill="#1B2333" text-anchor="start">Incidencias por categoría · noviembre 2026</text>
+<text x="1384" y="244" font-size="12" font-weight="400" fill="#6B7280" text-anchor="end">grafico.png</text>
+<rect x="360" y="308" width="90" height="432" rx="6" fill="#2457D6"/>
+<text x="405" y="298" font-size="14" font-weight="700" fill="#1B2333" text-anchor="middle">18</text>
+<text x="405" y="768" font-size="13" font-weight="400" fill="#6B7280" text-anchor="middle">Informática</text>
+<rect x="530" y="452" width="90" height="288" rx="6" fill="#2457D6"/>
+<text x="575" y="442" font-size="14" font-weight="700" fill="#1B2333" text-anchor="middle">12</text>
+<text x="575" y="768" font-size="13" font-weight="400" fill="#6B7280" text-anchor="middle">Electricidad</text>
+<rect x="700" y="572" width="90" height="168" rx="6" fill="#2457D6"/>
+<text x="745" y="562" font-size="14" font-weight="700" fill="#1B2333" text-anchor="middle">7</text>
+<text x="745" y="768" font-size="13" font-weight="400" fill="#6B7280" text-anchor="middle">Fontanería</text>
+<rect x="870" y="524" width="90" height="216" rx="6" fill="#2457D6"/>
+<text x="915" y="514" font-size="14" font-weight="700" fill="#1B2333" text-anchor="middle">9</text>
+<text x="915" y="768" font-size="13" font-weight="400" fill="#6B7280" text-anchor="middle">Climatización</text>
+<rect x="1040" y="620" width="90" height="120" rx="6" fill="#2457D6"/>
+<text x="1085" y="610" font-size="14" font-weight="700" fill="#1B2333" text-anchor="middle">5</text>
+<text x="1085" y="768" font-size="13" font-weight="400" fill="#6B7280" text-anchor="middle">Mobiliario</text>
+<rect x="1210" y="644" width="90" height="96" rx="6" fill="#2457D6"/>
+<text x="1255" y="634" font-size="14" font-weight="700" fill="#1B2333" text-anchor="middle">4</text>
+<text x="1255" y="768" font-size="13" font-weight="400" fill="#6B7280" text-anchor="middle">Carpintería</text>
+<line x1="320" y1="740" x2="1360" y2="740" stroke="#6B7280" stroke-width="1"/>
+<rect x="272" y="828" width="552" height="72" rx="14" fill="#fff" stroke="#D9DEE8" stroke-width="1"/>
+<text x="296" y="860" font-size="13" font-weight="500" fill="#6B7280" text-anchor="start">Tiempo medio de resolución</text>
+<text x="296" y="888" font-size="20" font-weight="700" fill="#1B2333" text-anchor="start">2,4 días</text>
+<rect x="856" y="828" width="552" height="72" rx="14" fill="#fff" stroke="#D9DEE8" stroke-width="1"/>
+<text x="880" y="860" font-size="13" font-weight="500" fill="#6B7280" text-anchor="start">Resueltas dentro de plazo</text>
+<text x="880" y="888" font-size="20" font-weight="700" fill="#15803D" text-anchor="start">87 %</text>
+</svg>

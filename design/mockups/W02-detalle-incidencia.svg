@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1024" viewBox="0 0 1440 1024" font-family="Inter, Arial, sans-serif"><title>W02-detalle-incidencia</title>
+<rect id="W02-detalle-incidencia" x="0" y="0" width="1440" height="1024" rx="0" fill="#F5F7FB"/>
+<rect x="0" y="0" width="240" height="1024" rx="0" fill="#102A5E"/>
+<text x="32" y="56" font-size="20" font-weight="700" fill="#fff" text-anchor="start">FixIt Campus</text>
+<text x="36" y="126" font-size="14" font-weight="400" fill="#B8C4E0" text-anchor="start">Dashboard</text>
+<rect x="16" y="148" width="208" height="40" rx="8" fill="#2457D6"/>
+<text x="36" y="174" font-size="14" font-weight="600" fill="#fff" text-anchor="start">Incidencias</text>
+<text x="36" y="222" font-size="14" font-weight="400" fill="#B8C4E0" text-anchor="start">Facturas</text>
+<text x="36" y="270" font-size="14" font-weight="400" fill="#B8C4E0" text-anchor="start">Analítica</text>
+<text x="36" y="318" font-size="14" font-weight="400" fill="#B8C4E0" text-anchor="start">Técnicos / Proveedores</text>
+<text x="36" y="984" font-size="14" font-weight="400" fill="#B8C4E0" text-anchor="start">Cerrar sesión</text>
+<text x="272" y="64" font-size="26" font-weight="700" fill="#1B2333" text-anchor="start"></text>
+<text x="1408" y="64" font-size="14" font-weight="500" fill="#6B7280" text-anchor="end">Técnico · J. Ruiz</text>
+<text x="272" y="40" font-size="13" font-weight="500" fill="#2457D6" text-anchor="start">‹ Volver a incidencias</text>
+<text x="272" y="84" font-size="26" font-weight="700" fill="#1B2333" text-anchor="start">#1041 · Fuga de agua en aseo</text>
+<rect x="272" y="98" width="70" height="24" rx="12" fill="#991B1B"/>
+<text x="307.0" y="114" font-size="12" font-weight="600" fill="#FFFFFF" text-anchor="middle">Urgente</text>
+<rect x="352" y="98" width="77" height="24" rx="12" fill="#DBEAFE"/>
+<text x="390.5" y="114" font-size="12" font-weight="600" fill="#1D4ED8" text-anchor="middle">En curso</text>
+<text x="450" y="115" font-size="13" font-weight="500" fill="#6B7280" text-anchor="start">Fecha objetivo: 06/11/2026 (mismo día)</text>
+<rect x="272" y="140" width="736" height="340" rx="14" fill="#fff" stroke="#D9DEE8" stroke-width="1"/>
+<text x="296" y="172" font-size="15" font-weight="700" fill="#1B2333" text-anchor="start">Descripción</text>
+<text x="296" y="198" font-size="14" font-weight="400" fill="#6B7280" text-anchor="start">Gotea agua del techo del aseo de la planta 1, junto a los lavabos.</text>
+<text x="296" y="220" font-size="14" font-weight="400" fill="#6B7280" text-anchor="start">El suelo está mojado y hay riesgo de resbalón.</text>
+<rect x="296" y="240" width="300" height="160" rx="10" fill="#CBD5E1"/>
+<text x="446" y="325" font-size="13" font-weight="600" fill="#475569" text-anchor="middle">Foto adjunta</text>
+<text x="624" y="262" font-size="12" font-weight="400" fill="#6B7280" text-anchor="start">Comunicado por</text>
+<text x="624" y="282" font-size="14" font-weight="600" fill="#1B2333" text-anchor="start">L. Pérez (Alumno)</text>
+<text x="814" y="262" font-size="12" font-weight="400" fill="#6B7280" text-anchor="start">Espacio</text>
+<text x="814" y="282" font-size="14" font-weight="600" fill="#1B2333" text-anchor="start">Planta 1 · Aseos</text>
+<text x="624" y="322" font-size="12" font-weight="400" fill="#6B7280" text-anchor="start">Categoría</text>
+<text x="624" y="342" font-size="14" font-weight="600" fill="#1B2333" text-anchor="start">Fontanería</text>
+<text x="814" y="322" font-size="12" font-weight="400" fill="#6B7280" text-anchor="start">Fecha</text>
+<text x="814" y="342" font-size="14" font-weight="600" fill="#1B2333" text-anchor="start">06/11/2026 09:14</text>
+<text x="624" y="402" font-size="12" font-weight="500" fill="#B45309" text-anchor="start">Prioridad corregida por J. Ruiz (antes: Alta)</text>
+<rect x="272" y="496" width="736" height="400" rx="14" fill="#fff" stroke="#D9DEE8" stroke-width="1"/>
+<text x="296" y="528" font-size="15" font-weight="700" fill="#1B2333" text-anchor="start">Comentarios</text>
+<text x="296" y="560" font-size="12" font-weight="600" fill="#6B7280" text-anchor="start">J. Ruiz · 06/11 10:05</text>
+<text x="296" y="582" font-size="14" font-weight="400" fill="#1B2333" text-anchor="start">Hemos cerrado la llave de paso. Hoy cambiamos la tubería.</text>
+<text x="296" y="620" font-size="13" font-weight="600" fill="#1B2333" text-anchor="start">Nuevo comentario</text>
+<rect x="296" y="628" width="688" height="64" rx="10" fill="#fff" stroke="#D9DEE8" stroke-width="1"/>
+<text x="310" y="654" font-size="15" font-weight="400" fill="#6B7280" text-anchor="start">Escribe un comentario para el usuario…</text>
+<rect x="864" y="704" width="120" height="40" rx="10" fill="#2457D6"/>
+<text x="924.0" y="729.0" font-size="14" font-weight="600" fill="#fff" text-anchor="middle">Comentar</text>
+<text x="296" y="780" font-size="15" font-weight="700" fill="#1B2333" text-anchor="start">Historial de cambios</text>
+<circle cx="304" cy="807" r="5" fill="#2457D6"/>
+<text x="320" y="812" font-size="12" font-weight="500" fill="#6B7280" text-anchor="start">06/11 09:14</text>
+<text x="410" y="812" font-size="13" font-weight="400" fill="#1B2333" text-anchor="start">Incidencia creada por L. Pérez · Abierta</text>
+<circle cx="304" cy="835" r="5" fill="#2457D6"/>
+<text x="320" y="840" font-size="12" font-weight="500" fill="#6B7280" text-anchor="start">06/11 10:02</text>
+<text x="410" y="840" font-size="13" font-weight="400" fill="#1B2333" text-anchor="start">Asignada a J. Ruiz · En curso</text>
+<circle cx="304" cy="863" r="5" fill="#2457D6"/>
+<text x="320" y="868" font-size="12" font-weight="500" fill="#6B7280" text-anchor="start">06/11 10:04</text>
+<text x="410" y="868" font-size="13" font-weight="400" fill="#1B2333" text-anchor="start">Prioridad cambiada de Alta a Urgente</text>
+<rect x="1032" y="140" width="376" height="756" rx="14" fill="#fff" stroke="#D9DEE8" stroke-width="1"/>
+<text x="1056" y="172" font-size="15" font-weight="700" fill="#1B2333" text-anchor="start">Gestión</text>
+<text x="1056" y="204" font-size="13" font-weight="600" fill="#1B2333" text-anchor="start">Estado</text>
+<line x1="1080" y1="232" x2="1180" y2="232" stroke="#2457D6" stroke-width="2"/>
+<circle cx="1080" cy="232" r="10" fill="#2457D6" stroke="#2457D6" stroke-width="2"/>
+<text x="1080" y="262" font-size="12" font-weight="600" fill="#1B2333" text-anchor="middle">Abierta</text>
+<line x1="1180" y1="232" x2="1280" y2="232" stroke="#D9DEE8" stroke-width="2"/>
+<circle cx="1180" cy="232" r="10" fill="#2457D6" stroke="#2457D6" stroke-width="2"/>
+<text x="1180" y="262" font-size="12" font-weight="600" fill="#1B2333" text-anchor="middle">En curso</text>
+<line x1="1280" y1="232" x2="1380" y2="232" stroke="#D9DEE8" stroke-width="2"/>
+<circle cx="1280" cy="232" r="10" fill="#fff" stroke="#D9DEE8" stroke-width="2"/>
+<text x="1280" y="262" font-size="12" font-weight="400" fill="#6B7280" text-anchor="middle">Resuelta</text>
+<circle cx="1380" cy="232" r="10" fill="#fff" stroke="#D9DEE8" stroke-width="2"/>
+<text x="1380" y="262" font-size="12" font-weight="400" fill="#6B7280" text-anchor="middle">Cerrada</text>
+<rect x="1056" y="282" width="328" height="44" rx="10" fill="#2457D6"/>
+<text x="1220.0" y="309.0" font-size="16" font-weight="600" fill="#fff" text-anchor="middle">Marcar como Resuelta</text>
+<text x="1056" y="346" font-size="12" font-weight="400" fill="#6B7280" text-anchor="start">Solo se puede cerrar desde Resuelta.</text>
+<text x="1056" y="378" font-size="13" font-weight="600" fill="#1B2333" text-anchor="start">Asignar a técnico</text>
+<rect x="1056" y="386" width="328" height="44" rx="10" fill="#fff" stroke="#D9DEE8" stroke-width="1"/>
+<text x="1070" y="413.0" font-size="15" font-weight="400" fill="#1B2333" text-anchor="start">J. Ruiz (Técnico)</text>
+<path d="M1354 405.0 l7 7 l7 -7" fill="none" stroke="#6B7280" stroke-width="2"/>
+<text x="1056" y="454" font-size="13" font-weight="600" fill="#1B2333" text-anchor="start">O a proveedor externo</text>
+<rect x="1056" y="462" width="328" height="44" rx="10" fill="#fff" stroke="#D9DEE8" stroke-width="1"/>
+<text x="1070" y="489.0" font-size="15" font-weight="400" fill="#6B7280" text-anchor="start">Ninguno</text>
+<path d="M1354 481.0 l7 7 l7 -7" fill="none" stroke="#6B7280" stroke-width="2"/>
+<text x="1056" y="530" font-size="13" font-weight="600" fill="#1B2333" text-anchor="start">Prioridad (propuesta: Alta)</text>
+<rect x="1056" y="538" width="328" height="44" rx="10" fill="#fff" stroke="#D9DEE8" stroke-width="1"/>
+<text x="1070" y="565.0" font-size="15" font-weight="400" fill="#1B2333" text-anchor="start">Urgente</text>
+<path d="M1354 557.0 l7 7 l7 -7" fill="none" stroke="#6B7280" stroke-width="2"/>
+<text x="1056" y="606" font-size="13" font-weight="600" fill="#1B2333" text-anchor="start">Motivo del cambio de prioridad</text>
+<rect x="1056" y="614" width="328" height="44" rx="10" fill="#fff" stroke="#D9DEE8" stroke-width="1"/>
+<text x="1070" y="641.0" font-size="15" font-weight="400" fill="#1B2333" text-anchor="start">Riesgo de resbalón</text>
+<rect x="1056" y="690" width="328" height="44" rx="10" fill="#fff" stroke="#2457D6" stroke-width="1.5"/>
+<text x="1220.0" y="717.0" font-size="16" font-weight="600" fill="#2457D6" text-anchor="middle">Guardar cambios</text>
+</svg>

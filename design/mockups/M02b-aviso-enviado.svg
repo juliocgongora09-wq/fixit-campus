@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844" font-family="Inter, Arial, sans-serif"><title>M02b-aviso-enviado</title>
+<rect id="M02b-aviso-enviado" x="0" y="0" width="390" height="844" rx="0" fill="#F5F7FB"/>
+<rect x="0" y="0" width="390" height="96" rx="0" fill="#2457D6"/>
+<text x="24" y="66" font-size="22" font-weight="700" fill="#fff" text-anchor="start">Comunicar avería</text>
+<circle cx="195" cy="200" r="48" fill="#DCFCE7"/>
+<path d="M173 200 l15 15 l28 -30" fill="none" stroke="#15803D" stroke-width="6"/>
+<text x="195" y="288" font-size="24" font-weight="700" fill="#1B2333" text-anchor="middle">Aviso enviado</text>
+<text x="195" y="314" font-size="14" font-weight="400" fill="#6B7280" text-anchor="middle">Te avisaremos cuando cambie su estado.</text>
+<rect x="24" y="344" width="342" height="170" rx="14" fill="#fff" stroke="#D9DEE8" stroke-width="1"/>
+<text x="40" y="374" font-size="16" font-weight="700" fill="#1B2333" text-anchor="start">Proyector no enciende</text>
+<text x="40" y="396" font-size="13" font-weight="400" fill="#6B7280" text-anchor="start">Aula 2.04 · Informática</text>
+<rect x="40" y="414" width="70" height="24" rx="12" fill="#EDE9FE"/>
+<text x="75.0" y="430" font-size="12" font-weight="600" fill="#6D28D9" text-anchor="middle">Abierta</text>
+<rect x="150" y="414" width="48" height="24" rx="12" fill="#FFEDD5"/>
+<text x="174.0" y="430" font-size="12" font-weight="600" fill="#C2410C" text-anchor="middle">Alta</text>
+<line x1="40" y1="456" x2="350" y2="456" stroke="#D9DEE8" stroke-width="1"/>
+<text x="40" y="482" font-size="13" font-weight="500" fill="#6B7280" text-anchor="start">Fecha objetivo</text>
+<text x="350" y="482" font-size="14" font-weight="700" fill="#1B2333" text-anchor="end">27/11/2026</text>
+<text x="40" y="502" font-size="12" font-weight="400" fill="#6B7280" text-anchor="start">Plazo: 1 día laborable</text>
+<rect x="24" y="540" width="342" height="52" rx="10" fill="#2457D6"/>
+<text x="195.0" y="571.0" font-size="16" font-weight="600" fill="#fff" text-anchor="middle">Ver mis avisos</text>
+<rect x="24" y="604" width="342" height="52" rx="10" fill="#fff" stroke="#2457D6" stroke-width="1.5"/>
+<text x="195.0" y="635.0" font-size="16" font-weight="600" fill="#2457D6" text-anchor="middle">Comunicar otra avería</text>
+<rect x="0" y="764" width="390" height="80" rx="0" fill="#fff" stroke="#D9DEE8" stroke-width="1"/>
+<circle cx="65" cy="794" r="11" fill="#2457D6" stroke="#2457D6" stroke-width="2"/>
+<text x="65" y="826" font-size="12" font-weight="600" fill="#2457D6" text-anchor="middle">Comunicar</text>
+<circle cx="195" cy="794" r="11" fill="#fff" stroke="#6B7280" stroke-width="2"/>
+<text x="195" y="826" font-size="12" font-weight="400" fill="#6B7280" text-anchor="middle">Mis avisos</text>
+<circle cx="325" cy="794" r="11" fill="#fff" stroke="#6B7280" stroke-width="2"/>
+<text x="325" y="826" font-size="12" font-weight="400" fill="#6B7280" text-anchor="middle">Perfil</text>
+</svg>

@@ -1,0 +1,42 @@
+# Secrets and local configuration (never upload passwords, tokens or keys)
+.env
+*.env
+config.properties
+application-local.properties
+!*.example
+
+# Java / Maven / Gradle
+target/
+build/
+*.class
+.gradle/
+out/
+
+# Node / React
+node_modules/
+dist/
+npm-debug.log*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Android
+*.apk
+*.aab
+local.properties
+.cxx/
+
+# IDEs and OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Uploaded photos and generated files
+uploads/
+analytics/output/

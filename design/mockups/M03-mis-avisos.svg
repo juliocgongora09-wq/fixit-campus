@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844" font-family="Inter, Arial, sans-serif"><title>M03-mis-avisos</title>
+<rect id="M03-mis-avisos" x="0" y="0" width="390" height="844" rx="0" fill="#F5F7FB"/>
+<rect x="0" y="0" width="390" height="96" rx="0" fill="#2457D6"/>
+<text x="24" y="66" font-size="22" font-weight="700" fill="#fff" text-anchor="start">Mis avisos</text>
+<rect x="24" y="112" width="62" height="34" rx="17" fill="#2457D6"/>
+<text x="55.0" y="134" font-size="13" font-weight="600" fill="#fff" text-anchor="middle">Todos</text>
+<rect x="94" y="112" width="76" height="34" rx="17" fill="#fff" stroke="#D9DEE8" stroke-width="1"/>
+<text x="132.0" y="134" font-size="13" font-weight="600" fill="#1B2333" text-anchor="middle">Abierta</text>
+<rect x="178" y="112" width="84" height="34" rx="17" fill="#fff" stroke="#D9DEE8" stroke-width="1"/>
+<text x="220.0" y="134" font-size="13" font-weight="600" fill="#1B2333" text-anchor="middle">En curso</text>
+<rect x="270" y="112" width="84" height="34" rx="17" fill="#fff" stroke="#D9DEE8" stroke-width="1"/>
+<text x="312.0" y="134" font-size="13" font-weight="600" fill="#1B2333" text-anchor="middle">Resuelta</text>
+<rect x="24" y="166" width="342" height="132" rx="14" fill="#fff" stroke="#D9DEE8" stroke-width="1"/>
+<text x="40" y="196" font-size="16" font-weight="700" fill="#1B2333" text-anchor="start">Proyector no enciende</text>
+<text x="40" y="218" font-size="13" font-weight="400" fill="#6B7280" text-anchor="start">Aula 2.04 · 26/11/2026</text>
+<rect x="40" y="238" width="70" height="24" rx="12" fill="#EDE9FE"/>
+<text x="75.0" y="254" font-size="12" font-weight="600" fill="#6D28D9" text-anchor="middle">Abierta</text>
+<rect x="150" y="238" width="48" height="24" rx="12" fill="#FFEDD5"/>
+<text x="174.0" y="254" font-size="12" font-weight="600" fill="#C2410C" text-anchor="middle">Alta</text>
+<text x="40" y="284" font-size="13" font-weight="600" fill="#2457D6" text-anchor="start">Ver detalle</text>
+<rect x="24" y="314" width="342" height="132" rx="14" fill="#fff" stroke="#D9DEE8" stroke-width="1"/>
+<text x="40" y="344" font-size="16" font-weight="700" fill="#1B2333" text-anchor="start">Fuga de agua en aseo</text>
+<text x="40" y="366" font-size="13" font-weight="400" fill="#6B7280" text-anchor="start">Planta 1 · 06/11/2026</text>
+<rect x="40" y="386" width="77" height="24" rx="12" fill="#DBEAFE"/>
+<text x="78.5" y="402" font-size="12" font-weight="600" fill="#1D4ED8" text-anchor="middle">En curso</text>
+<rect x="150" y="386" width="70" height="24" rx="12" fill="#991B1B"/>
+<text x="185.0" y="402" font-size="12" font-weight="600" fill="#FFFFFF" text-anchor="middle">Urgente</text>
+<text x="40" y="432" font-size="13" font-weight="600" fill="#2457D6" text-anchor="start">Ver detalle</text>
+<rect x="24" y="462" width="342" height="132" rx="14" fill="#fff" stroke="#D9DEE8" stroke-width="1"/>
+<text x="40" y="492" font-size="16" font-weight="700" fill="#1B2333" text-anchor="start">Enchufe suelto</text>
+<text x="40" y="514" font-size="13" font-weight="400" fill="#6B7280" text-anchor="start">Lab. Redes · 03/11/2026</text>
+<rect x="40" y="534" width="77" height="24" rx="12" fill="#DCFCE7"/>
+<text x="78.5" y="550" font-size="12" font-weight="600" fill="#15803D" text-anchor="middle">Resuelta</text>
+<rect x="150" y="534" width="56" height="24" rx="12" fill="#FEF3C7"/>
+<text x="178.0" y="550" font-size="12" font-weight="600" fill="#B45309" text-anchor="middle">Media</text>
+<text x="40" y="580" font-size="13" font-weight="600" fill="#2457D6" text-anchor="start">Ver detalle</text>
+<rect x="24" y="610" width="342" height="132" rx="14" fill="#fff" stroke="#D9DEE8" stroke-width="1"/>
+<text x="40" y="640" font-size="16" font-weight="700" fill="#1B2333" text-anchor="start">Silla rota</text>
+<text x="40" y="662" font-size="13" font-weight="400" fill="#6B7280" text-anchor="start">Aula 1.12 · 28/10/2026</text>
+<rect x="40" y="682" width="70" height="24" rx="12" fill="#E5E7EB"/>
+<text x="75.0" y="698" font-size="12" font-weight="600" fill="#374151" text-anchor="middle">Cerrada</text>
+<rect x="150" y="682" width="48" height="24" rx="12" fill="#CCFBF1"/>
+<text x="174.0" y="698" font-size="12" font-weight="600" fill="#0F766E" text-anchor="middle">Baja</text>
+<text x="40" y="728" font-size="13" font-weight="600" fill="#2457D6" text-anchor="start">Ver detalle</text>
+<rect x="0" y="764" width="390" height="80" rx="0" fill="#fff" stroke="#D9DEE8" stroke-width="1"/>
+<circle cx="65" cy="794" r="11" fill="#fff" stroke="#6B7280" stroke-width="2"/>
+<text x="65" y="826" font-size="12" font-weight="400" fill="#6B7280" text-anchor="middle">Comunicar</text>
+<circle cx="195" cy="794" r="11" fill="#2457D6" stroke="#2457D6" stroke-width="2"/>
+<text x="195" y="826" font-size="12" font-weight="600" fill="#2457D6" text-anchor="middle">Mis avisos</text>
+<circle cx="325" cy="794" r="11" fill="#fff" stroke="#6B7280" stroke-width="2"/>
+<text x="325" y="826" font-size="12" font-weight="400" fill="#6B7280" text-anchor="middle">Perfil</text>
+</svg>

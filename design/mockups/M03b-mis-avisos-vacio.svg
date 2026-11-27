@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844" font-family="Inter, Arial, sans-serif"><title>M03b-mis-avisos-vacio</title>
+<rect id="M03b-mis-avisos-vacio" x="0" y="0" width="390" height="844" rx="0" fill="#F5F7FB"/>
+<rect x="0" y="0" width="390" height="96" rx="0" fill="#2457D6"/>
+<text x="24" y="66" font-size="22" font-weight="700" fill="#fff" text-anchor="start">Mis avisos</text>
+<circle cx="195" cy="300" r="48" fill="#E5E7EB"/>
+<rect x="175" y="284" width="40" height="32" rx="6" fill="#CBD5E1"/>
+<text x="195" y="384" font-size="16" font-weight="600" fill="#1B2333" text-anchor="middle">Aún no has comunicado</text>
+<text x="195" y="406" font-size="16" font-weight="600" fill="#1B2333" text-anchor="middle">ninguna avería</text>
+<text x="195" y="432" font-size="13" font-weight="400" fill="#6B7280" text-anchor="middle">Cuando lo hagas, podrás seguir aquí su estado.</text>
+<rect x="105" y="456" width="180" height="44" rx="10" fill="#2457D6"/>
+<text x="195.0" y="483.0" font-size="16" font-weight="600" fill="#fff" text-anchor="middle">Comunicar avería</text>
+<rect x="0" y="764" width="390" height="80" rx="0" fill="#fff" stroke="#D9DEE8" stroke-width="1"/>
+<circle cx="65" cy="794" r="11" fill="#fff" stroke="#6B7280" stroke-width="2"/>
+<text x="65" y="826" font-size="12" font-weight="400" fill="#6B7280" text-anchor="middle">Comunicar</text>
+<circle cx="195" cy="794" r="11" fill="#2457D6" stroke="#2457D6" stroke-width="2"/>
+<text x="195" y="826" font-size="12" font-weight="600" fill="#2457D6" text-anchor="middle">Mis avisos</text>
+<circle cx="325" cy="794" r="11" fill="#fff" stroke="#6B7280" stroke-width="2"/>
+<text x="325" y="826" font-size="12" font-weight="400" fill="#6B7280" text-anchor="middle">Perfil</text>
+</svg>

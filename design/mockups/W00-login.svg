@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1024" viewBox="0 0 1440 1024" font-family="Inter, Arial, sans-serif"><title>W00-login</title>
+<rect id="W00-login" x="0" y="0" width="1440" height="1024" rx="0" fill="#F5F7FB"/>
+<rect x="560" y="200" width="320" height="520" rx="16" fill="#fff" stroke="#D9DEE8" stroke-width="1"/>
+<rect x="680" y="240" width="80" height="80" rx="22" fill="#2457D6"/>
+<text x="720" y="293" font-size="32" font-weight="700" fill="#fff" text-anchor="middle">FC</text>
+<text x="720" y="360" font-size="24" font-weight="700" fill="#1B2333" text-anchor="middle">FixIt Campus</text>
+<text x="720" y="386" font-size="13" font-weight="400" fill="#6B7280" text-anchor="middle">Acceso para técnicos y administración</text>
+<text x="592" y="430" font-size="13" font-weight="600" fill="#1B2333" text-anchor="start">Correo institucional</text>
+<rect x="592" y="438" width="256" height="48" rx="10" fill="#fff" stroke="#D9DEE8" stroke-width="1"/>
+<text x="606" y="467.0" font-size="15" font-weight="400" fill="#1B2333" text-anchor="start">tecnico@campus.edu</text>
+<text x="592" y="514" font-size="13" font-weight="600" fill="#1B2333" text-anchor="start">Contraseña</text>
+<rect x="592" y="522" width="256" height="48" rx="10" fill="#fff" stroke="#D9DEE8" stroke-width="1"/>
+<text x="606" y="551.0" font-size="15" font-weight="400" fill="#1B2333" text-anchor="start">••••••••</text>
+<rect x="592" y="610" width="256" height="48" rx="10" fill="#2457D6"/>
+<text x="720.0" y="639.0" font-size="16" font-weight="600" fill="#fff" text-anchor="middle">Entrar</text>
+<text x="720" y="690" font-size="13" font-weight="500" fill="#2457D6" text-anchor="middle">¿Has olvidado tu contraseña?</text>
+</svg>
